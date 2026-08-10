@@ -9,18 +9,13 @@ The project focuses on creating an immersive automotive experience with an inter
 ## 🚘 Live Demo
 
 **Live Website:**  
-Add your Vercel deployment URL here.
+[Add your Vercel deployment URL here.](https://bmw-ui-gamma.vercel.app/)
 
-Example:
 
-https://your-project.vercel.app
-
----
 
 ## 📸 Preview
 
-Add screenshots of the project here.
-
+![alt text]({9938FA7B-DCFD-4523-8B87-E7F1340005CC}.png) ![alt text]({00084443-FA6F-4F91-AA78-639047FC2ABC}.png) ![alt text]({C2B27B88-EC01-4CBA-8874-C2D647B8EB1F}.png)
 ```text
 Hero Section
 ↓
